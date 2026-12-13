@@ -8,5 +8,3 @@
 | `percent_used` | 已用百分比 |
 | `resets_at` | 重置时间 |
 | `additional_tokens` | 额外额度 |
-
-[查看 Muse 网关](https://github.com/ruiruizl/muse-go-gw)
